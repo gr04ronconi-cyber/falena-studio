@@ -8,17 +8,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--or:#d44c22;--or2:#b93d16;--ink:#44403f;--mut:#7d7470;--wh:#fff;--cr:#fbf3ec;--nav:clamp(64px,4.4vw,92px);--ease:cubic-bezier(.2,.8,.2,1)}
+:root{color-scheme:light;--or:#d44c22;--or2:#b93d16;--ink:#44403f;--mut:#7d7470;--wh:#fff;--cr:#fbf3ec;--nav:clamp(64px,3.3vw,72px);--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:84px;background:#fff}
-body{margin:0;background:#fff;color:var(--ink);font:clamp(15px,calc(.42vw + 9.5px),21px)/1.6 'Space Mono',ui-monospace,monospace;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);font:clamp(15px,calc(.3vw + 9.5px),17px)/1.6 'Space Mono',ui-monospace,monospace;overflow-x:clip}
 h1,h2,h3{font-family:Archivo,'Arial Black',sans-serif;font-stretch:125%;font-weight:900;line-height:1.02;margin:0;text-transform:uppercase;letter-spacing:-.01em}
 a{color:inherit}
 img,svg{display:block}
 button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.w{max-width:none;margin:0 auto;padding:0 clamp(16px,5vw,140px)}
+.w{max-width:none;margin:0 auto;padding:0 clamp(16px,6vw,180px)}
 .demo{position:relative;z-index:60;background:var(--ink);color:#fff;text-align:center;font-size:13px;padding:6px 12px}
 
 /* barra */
@@ -26,10 +26,10 @@ nav{position:sticky;top:0;z-index:40;height:var(--nav)}
 nav:before{content:"";position:absolute;inset:0;background:rgba(255,255,255,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:2px solid var(--or);opacity:var(--solid,0)}
 nav .w{position:relative;height:100%;display:flex;align-items:center;gap:clamp(8px,2vw,28px)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--or);margin-right:auto;opacity:var(--mark,0)}
-.brand .moth{width:clamp(34px,2.2vw,46px);height:auto;aspect-ratio:34/31}
-.brand b{white-space:nowrap;font-family:Archivo;font-stretch:125%;font-weight:900;font-size:clamp(17px,1.1vw,24px);letter-spacing:-.01em}
+.brand .moth{width:clamp(34px,1.65vw,36px);height:auto;aspect-ratio:34/31}
+.brand b{white-space:nowrap;font-family:Archivo;font-stretch:125%;font-weight:900;font-size:clamp(17px,.82vw,19px);letter-spacing:-.01em}
 .menu{display:flex;gap:2px}
-.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 clamp(10px,.8vw,18px);text-decoration:none;font-weight:700;font-size:clamp(14px,.85vw,19px)}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 clamp(10px,.6vw,14px);text-decoration:none;font-weight:700;font-size:clamp(14px,.64vw,15px)}
 .menu a:hover{color:var(--or)}
 .burger{display:none}
 @media(max-width:760px){.brand{opacity:1}.brand b{font-size:15px}
@@ -43,19 +43,19 @@ nav .w{position:relative;height:100%;display:flex;align-items:center;gap:clamp(8
 .menu a:hover{color:#fff}
 .cartbtn{padding:0 12px;font-size:14px}
 nav .w{gap:8px}}
-.cartbtn{display:inline-flex;align-items:center;gap:8px;min-height:clamp(44px,2.6vw,56px);padding:0 clamp(16px,1.2vw,26px);font-size:clamp(15px,.9vw,19px);border:0;border-radius:4px;background:var(--or);color:#fff;font-weight:700}
+.cartbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 clamp(16px,.9vw,20px);font-size:clamp(15px,.68vw,16px);border:0;border-radius:4px;background:var(--or);color:#fff;font-weight:700}
 .cartbtn i{font-style:normal;background:#fff;color:var(--or);border-radius:3px;padding:0 7px;font-size:13px}
 
 /* apertura: logo fermo al centro che scivola sullo sfondo */
 .stage{position:fixed;inset:0;z-index:0;display:grid;place-items:center;pointer-events:none;padding-bottom:clamp(120px,22vh,220px)}
-.stage .flogo{width:clamp(220px,min(34vw,52vh),720px);height:auto;color:var(--or);--cream:#fff;
+.stage .flogo{width:clamp(220px,min(25.5vw,39vh),540px);height:auto;color:var(--or);--cream:#fff;
  transform:scale(calc(1 - var(--p,0)*.18));filter:blur(calc(var(--p,0)*14px));opacity:calc(1 - var(--p,0)*.86);will-change:transform,filter,opacity}
 main,footer{position:relative;z-index:1}
 .hero{min-height:calc(100svh - var(--nav));display:grid;align-items:end;justify-items:center;text-align:center;padding:0 16px clamp(32px,7vh,80px)}
 .hero div{opacity:calc(1 - var(--p,0)*2.4);transform:translateY(calc(var(--p,0)*-30px))}
-.hero h1{font-size:clamp(26px,3.6vw,84px);color:var(--ink)}
+.hero h1{font-size:clamp(26px,2.7vw,63px);color:var(--ink)}
 .hero p{margin:10px 0 0;color:var(--mut)}
-.hint{display:inline-block;margin-top:18px;font-size:clamp(13px,.8vw,18px);color:var(--or);font-weight:700;text-decoration:none}
+.hint{display:inline-block;margin-top:18px;font-size:clamp(13px,.6vw,14px);color:var(--or);font-weight:700;text-decoration:none}
 
 /* ali che sbattono */
 .wl,.wr{transform-box:view-box;transform-origin:493px 135.5px}
@@ -66,9 +66,9 @@ main,footer{position:relative;z-index:1}
 
 /* sezioni */
 .band{padding:clamp(56px,9vw,120px) 0}
-.kick{font-weight:700;font-size:clamp(13px,.8vw,18px);color:var(--or);margin:0 0 12px;display:flex;align-items:center;gap:8px}
+.kick{font-weight:700;font-size:clamp(13px,.6vw,14px);color:var(--or);margin:0 0 12px;display:flex;align-items:center;gap:8px}
 .kick .moth{width:22px;height:20px;color:var(--or)}
-.big{font-size:clamp(32px,5vw,120px);color:var(--ink)}
+.big{font-size:clamp(30px,3.75vw,90px);color:var(--ink)}
 .big em{font-style:normal;color:var(--or)}
 .lead{max-width:62ch;margin:16px 0 0}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-top:36px}
@@ -139,7 +139,7 @@ input[type=text],input[type=email],input[type=tel],textarea,select{width:100%;pa
 .qty span{min-width:3em;text-align:center;font-weight:700}
 .tot{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:2px solid var(--ink);padding-top:14px;margin-top:6px}
 .tot b{font-family:Archivo;font-stretch:125%;font-weight:900;font-size:clamp(26px,3vw,34px);color:var(--or)}
-.small{font-size:clamp(13px,.75vw,17px);color:var(--mut)}
+.small{font-size:clamp(13px,.56vw,14px);color:var(--mut)}
 .add{width:100%;min-height:52px;border:0;border-radius:4px;background:var(--or);color:#fff;font-weight:700;font-size:16px;margin-top:14px}
 .add.ghost{background:#fff;color:var(--or);border:2px solid var(--or)}
 
@@ -253,7 +253,7 @@ html.js .in .km .moth{transform:none}
 .wk img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
 .wk button:hover img,.wk button:focus-visible img{transform:scale(1.06)}
 .wk button:focus-visible{outline:3px solid var(--or);outline-offset:2px}
-.wk span{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;font-size:clamp(11px,.7vw,16px);font-weight:700;line-height:1.25;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.wk span{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;font-size:clamp(11px,.52vw,13px);font-weight:700;line-height:1.25;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72))}
 .works .small a,.cont a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 #lb{position:fixed;inset:0;z-index:90;background:rgba(20,16,15,.92);display:none;place-items:center;padding:4vmin}
 #lb.on{display:grid}
@@ -265,7 +265,7 @@ html.js .in .km .moth{transform:none}
 #lb .x{top:16px;right:16px}#lb .pv{left:12px;top:50%}#lb .nx{right:12px;top:50%}
 .soon{padding:clamp(24px,4vw,48px) 0}
 .soonin{background:var(--or);color:#fff;border-radius:10px;padding:clamp(24px,4vw,48px);display:flex;gap:clamp(18px,3vw,36px);align-items:center;flex-wrap:wrap}
-.soonin h2{font-size:clamp(28px,4vw,96px)}
+.soonin h2{font-size:clamp(28px,3vw,72px)}
 .soonin p{margin:10px 0 0;max-width:52ch}
 .km.big2{width:96px;height:104px;color:#fff}
 .km.big2 .hexi{color:#fff}
@@ -278,6 +278,7 @@ a.cartbtn{text-decoration:none}
 
 .m3 .fb{display:none;position:absolute;inset:0}.m3 .fb svg{width:100%;height:100%}.m3.nogl .fb{display:block}.m3.nogl canvas,.m3.nogl .m3cap{display:none}
 @media(max-width:600px){.cont{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:861px){.foto{max-height:72vh;aspect-ratio:auto;height:min(72vh,calc((100vw - 12vw) * .42 * 1.25))}.m3{max-height:66vh}}
 </style>
 </head>
 <body>
